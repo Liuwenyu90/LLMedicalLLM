@@ -1,0 +1,22 @@
+jsonlines==4.0.0
+tqdm
+cleantext==1.1.4 # Used for preprocessing and cleaning text data
+ipdb  # An interactive debugger for debugging Python code
+#PyPDF2==3.0.1  # Used for working with PDF files
+#fitz==0.0.1dev
+paddleocr==2.7.0
+opencv-python
+layoutparser
+pymupdf
+common
+dual
+tight #镜像源使用 https://pypi.tuna.tsinghua.edu.cn/simple可找到
+data
+prox
+paddlepaddle
+#tensorflow-intel tensorflow tensorboard gradio botocore
+
+
+
+
+

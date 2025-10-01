@@ -1,0 +1,445 @@
+中华物理医学与康复杂志2023年7月第45卷第7期ChinJPhys MedRehabil，July2023，Vol.45，No.
+
+
+骨髓间充质干细胞治疗新生鼠缺氧缺血性
+脑损伤的研究
+
+
+木爱金王乃针郑军凡’敖丽娟²陈茉弦
+
+
+福州市第二医院,福州350007；2昆明医科大学康复学院,昆明
+650500
+通信作者:陈茉弦，Email：37774290@ qq.com
+
+
+585
+
+
+·基础研究，
+
+
+【摘要】目的观察骨髓间充质干细胞移植治疗新生鼠缺氧缺血性脑损伤对小胶质细胞和神经元表达
+的影响。方法将 10 日龄 C57BL/6 小鼠 60 只按随机区组法分为假手术组、缺氧缺血组、安慰剂组和干细胞
+组,每组 15 只小鼠。缺氧缺血组、安慰剂组和干细胞组均进行缺氧缺血模型制备,假手术组仅颈部切口后缝
+合。安慰剂组造模完成后用脑立体定位仪下在前卤点注射磷酸盐缓冲液,干细胞组造模完成后用同样的方法
+在同一位置注射骨髓间充质干细胞。干细胞组移植7d后,取 4组小鼠的脑组织,用透射电镜观察其脑组织
+超微结构,采用免疫荧光染色观察4组小鼠左侧脑皮质神经元和小胶质细胞表达情况,并进行比较。结果
+干细胞移植7d后,干细胞组神经元形态改善,神经纤维肿胀减轻。干细胞移植7 d后,皮质区神经元的表达
+存在组间差异[F(3,8)=88.080,P<0.05］,干细胞组小鼠左侧皮质神经元表达显著多于缺氧缺血组和安慰剂
+组,差异均有统计学意义(P<0.05）;干细胞移植7d后,皮质区小胶质细胞的表达存在组间差异[F(3,8）=
+11.331,P=0.003］,干细胞组小胶质细胞的表达显著低于缺氧缺血组和安慰剂组,差异均有统计学意义（P<
+0.05）。结论骨髓间充质干细胞治疗新生鼠缺氧缺血性脑损伤可能通过抑制小胶质细胞表达来诱导神经元
+再生，减轻炎症反应。
+【关键词】骨髓间充质干细胞；缺氧缺血性脑损伤；小胶质细胞；神经元
+基金项目:福建省创伤骨科急救与康复临床医学研究中心（2020Y2014）；云南省科技厅科技计划项目基
+础研究专项（202301AT070263）；昆明医科大学研究生创新基金（2022B20)
+D0I : 10.3760/ cma.i.issn.0254-1424.2023.07.002
+
+
+ransplanting bone marrow mesenchymal stem cells can induce neural regeneration
+
+
+Iransplanting bone marrow mesenchymal stem celis can induce neural regeneration
+Lin Aijin' , Wang Naizheng', Zheng Junfan' , Ao Lijuan' , Chen Moxian
+Fuzhou Second Hospital, Fuzhou 350007, China; ^College of Rehabilitation, Kunming Medical University, Kunming
+650500，China
+Corresponding author: Chen Moxian, Email : 37774290@ qq.com
+
+
+[Abstract
+Ubjective
+nesencnymalsterr
+(BMSCs） on microglia and neuron expression in newborn mice with hypoxic-ischemic brain damage ( HIBD)
+Methods Sixty 10-day-old C57BL/6 mice were randomly divided into a sham operation group, a hypoxic-ischemia
+group, a placebo group and a stem cell group, each of 15. The hypoxia-ischemia model was induced in the hypoxia
+ischemia, placebo and stem cell groups , while the sham operation group was sutured after the neck incision. After
+successful modeling, the rats in the stem cell group were injected with BMSCs into the bregma while those in the
+placebo group received phosphate buffered saline. Seven days later, brain tissue was resected and its structure was
+observed using transmission electron microscopy. Immunofluorescence staining was performed to observe the expres-
+sion of microglia and neurons in the left cerebral cortex. Results Seven days after stem cell transplantation , the
+neuron morphology had improved and nerve fiber swelling was relieved in the stem cell group. The average expres
+sion of neurons was significantly greater in the stem cell group compared with the hypoxic-ischemia and placebo
+groups , while the expression of microglia was significantly lower. Conclusions Bone marrow mesenchymal stem
+cells may induce neuron regeneration and reduce inflammatory response by inhibiting the expression of microglia, at
+least in neonatal rats modeling hypoxic-ischemic brain injury.
+【Key words】 Bone marrow; Mesenchymal stem cells; Hypoxia; Ischemia; Brain damage; Micro-
+glia ;Neurons
+Funding : Fujian's Provincial Clinical Medical Research Center for First Aid and Rehabilitation in Orthopaedic
+Trauma （2020Y2014); a Yunnan Province Scie
+and Technology Plan project（202301AT070263）; Innovation
+
+
+：586
+
+
+Funding for Graduate Students of Kunming Medical University (2022B20)
+DOI: 10.3760/cma.j.issn.0254-1424.2023.07.002
+
+
+unding for Graduate Students of Kunming Medical University ( 2022B20)
+ DOI: 10.3760/ cma.j.issn.0254-1424.2023.07.002
+
+
+新生儿缺氧缺血性脑损伤（hypoxic-ischemic
+brain damage,HIBD）是指新生儿在出生后期,由于
+胎盘功能不全或脐带闭塞而导致的脑供血和供氧
+不足所引起的脑损伤",可能导致典型的神经发育
+缺陷,如运动障碍、智力发育迟滞、学习障碍、精神
+障碍等[2-4」。HIBD 的发病机制较为复杂,主要原因
+是炎症和缺血的共同作用导致自由基形成,从而导
+致神经元死亡和小胶质细胞增多[5}；同时,激活的
+小胶质细胞也会进一步加重炎症反应[6」。
+研究报道,治疗小胶质细胞介导的炎症对脑损
+伤具有神经保护作用[7-8},该结果提示,抑制小胶质
+细胞来减轻炎症反应可能成为围产期脑损伤有效
+的治疗靶点[9-10］。近年来,骨髓间充质间干细胞
+（bone mesenchymal stem cells，BMSCs）因其对机体
+受损组织具有再生治疗的潜力而越来越受到重
+视[11-12］。研究证明,BMSCs 在多种疾病模型中可以
+促进组织修复[13},且因其再生和免疫调节能力,已
+被证明是治疗早产相关疾病的最具价值的细
+胞[14-15]。目前,临床上鲜见将 BMSCs 应用于围产
+期脑损伤中的研究,致使BMSCs神经保护作用的
+确切机制仍不清楚。本研究旨在观察骨髓间充质
+干细胞治疗 HIBD 的疗效,并探讨其对神经元和小
+胶质细胞表达的影响
+
+
+材料和方法
+
+
+一、实验动物、试剂和设备
+1.实验动物和分组:10日龄无特定病原体（specific
+pathogen free,SPF)级 C57BL/6 小鼠 60只,不分雌雄，
+体重3.85～4.5g,按随机数字表法分为假手术组、缺氧
+缺血组、安慰剂组和干细胞组,每组小鼠 15只。所有
+小鼠均购买于昆明医科大学实验动物中心,动物许可
+证号：SYXK（滇）K2015-0002。饲养、实验过程均遵循
+科技部《实验动物管理条例》执行。
+2.实验试剂和仪器:细胞培养基（美国Gibco公
+司）、胎牛血清（美国Gibco公司）、0.25%胰酶（美
+国Gibco公司）、异氟烷（中国山东科源制药有限公
+司）、4'，6-二胖基-2-苯基吲哚（4'，6-diamidino-2-
+phenylindole,DAPI）（美国Sigma公司）、一抗神经
+元核抗原（neuronalnuclei,NeuN）（美国Abcam公
+司）、离子钙结合衔接分子-1（ionizedcalciumbin-
+ding adaptor molecule 1，Iba-1）（美 国Abcam 公
+司）、光学显微镜（美国Nikon公司，EcliPse80i
+型）小鼠脑立体定向仪（中国深圳瑞沃德生命科技
+
+
+中华物理医学与康复杂志2023年7月第45卷第7期ChinJPhysMedRehabil，July2023，Vol.45，No.7
+
+
+有限公司，ZF-FDC/S型）等。
+二、小鼠 BMSCs的分离、培养和鉴定
+将出生7d的C57/BL6小鼠用异氟烷（25ul/只)
+麻醉,随后放入75%酒精中浸泡10 min,在超净工作
+台上剪开小鼠皮肤,取下股骨和胫骨,剥离干净其表
+面的肌肉等,充分暴露出骨髓腔,用注射器取培养液
+注射入骨髓腔,将冲洗出的细胞置于离心管种离心
+后取上清液。用含有10%胎牛血清的细胞培养基培
+养BMSCs,置于37℃、体积分数5%二氧化碳的孵育
+箱中培养,每隔3d更换1次培养基,代细胞融合至
+80%开始传代。然后进行细胞表型鉴定,将干细胞用
+0.25%胰酶消化,加人10%胎牛血清培养液终止消
+化,离心后加入磷酸盐缓冲液（phosphatebuffered sa-
+line,PBS）,用细胞计数板计数细胞,调节细胞密度至
+1×10°个/ml,分别加人CD29、CD90、CD45、CD106
+-抗各10 ul,置于 37°℃恒温箱中孵育 30min,加入
+100 ul PBS使细胞总体积为 200 ul;以 PBS作为阴性
+对照,用流式细胞仪检测细胞表面标记分子的表达
+情况。
+三、BMSCs 的体外荧光标记
+于细胞移植前1d倒去培养瓶中的培养基,加入
+细胞培养基（含10%DAPI溶液）,置于 37℃、体积
+分数5%二氧化碳的孵育箱中培养细胞10 min,用
+PBS洗3次,在倒置荧光显微镜中观察。移植前调
+整细胞浓度为5×10L-。
+四、新生鼠缺氧缺血模型制备
+缺氧缺血组、安慰剂组和干细胞组根据改良的
+经典 Ricel16法制备模型,将出生第10 天的C57BL/6
+小鼠在异氟醚麻醉下,通过双重结扎左侧颈总动脉
+中间离断,休息1.5 h后暴露于含有8%氧气和92%
+氮气混合气体的34℃恒温缺氧箱中 45min。假手
+术组只进行麻醉后行左侧颈部切口。造模结束后将
+其放回母鼠身边自由饮食。
+五、干细胞注射
+造模结束后 24 h,干细胞组在脑立体定位仪的
+辅助下向新生小鼠左侧脑室内（前卤点下2 mm,左
+侧旁开2mm,深度2mm)注射5ul间充质干细胞悬
+液（含细胞5×10°个）,进针时间5min,安慰剂组按
+照相同方法注射PBS5 ul,缺氧缺血组和对照组不进
+行任何注射,依然自由饮食，常规饲养。于干细胞组
+移植7d后,4 组均分别随机取6只小鼠进行透射电
+镜检测,另取6只小鼠进行免疫荧光染色。
+六、透射电镜观察小鼠脑组织超微结构
+
+
+中华物理医学与康复杂志2023年7月第45卷第7期ChinJPhysMedRehabil，July2023，Vol.45，No.7
+
+
+干细胞组移植7d后，4组均按随机数字表法取
+6只小鼠,小鼠活体下迅速取脑,将组织切为大小
+1 mm?的组织块,迅速投入3%戊二醛中固定,要求
+2 min内完成。将组织用PBS冲洗后放入蔗糖缓冲
+液中 2 h,用 1%的四氧化饿固定液固定组织 2 h,再
+用浓度梯度为 50、70、90、100%的系列乙醇、丙酮脱
+水15min,用环氧丙烷812浸透包埋,在35℃和
+45℃温度下各聚合12h,然后置于60℃温度下聚合
+24 h,用超薄切片机对固定好的脑组织进行切片,切
+片厚度为60 nm,最后用醋酸铀-柠檬酸铅双染法进
+行染色，于透射电镜下观察。
+七、免疫荧光染色法观察小胶质细胞及神经元
+在小鼠左侧皮质的分布
+移植7d后,4组均按随机数字表法取6只小鼠,
+灌注取脑,聚乙二醇和聚乙烯醇的水溶性混合物
+（optimal cutting temperature compound,OCT）包埋,液
+氮速冻,随后在冰冻切片机制作 10 um厚的冰冻切
+片,进行免疫荧光染色。经复温PBST洗片后,组织
+上滴加10%山羊血清，常温放置1h,加人NeuN
+（1:200,abcam,ab104224）,Iba-1（1: 200, abcam,
+ab5076）过夜存放。次日加人CoraLite 488标记的山
+
+
+七、免疫荧光染色法观察小胶质细胞及神经元
+在小鼠左侧皮质的分布
+
+
+移植7d后,4组均按随机数字表法取6只小鼠，
+灌注取脑,聚乙二醇和聚乙烯醇的水溶性混合物
+(optimal cutting temperature compound,OCT）包埋,液
+氮速冻,随后在冰冻切片机制作 10 um厚的冰冻切
+片,进行免疫荧光染色。经复温PBST洗片后,组织
+上滴加10%山羊血清，常温放置1h,加入NeuN
+（1:200,abcam,ab104224）,Iba-1（1: 200, abcam,
+ab5076）过夜存放。次日加人CoraLite488标记的山
+
+
+587
+
+
+羊抗兔（1：100，proteintech,SA00013-2）置于温室避
+光2 h;洗片后滴加 DAPI盖上盖玻片,利用正置荧光
+显微镜进行观察和拍照。采用ImageJ图像处理软件
+计算其阳性细胞平均光密度值。
+八、统计学分析
+采用SPSS20.0版统计学软件对本研究所得数
+据进行分析,计量数据采用（±s）表示,符合正态分
+布采用单因素方差分析,两两比较采用非参数检验
+以P<0.05为差异有统计学差异
+
+
+结
+果
+
+
+一、小鼠骨髓间充质干细胞表型鉴定
+流式细胞仪检测结果显示,CD29、CD90等表达
+阳性,CD45、CD106 阴性,BMSCs 均一性好,纯度≥
+95.4%，详见图1。
+二、小鼠骨髓间充质干细胞的标记与和移植
+BMSCs是贴壁生长细胞,细胞呈细长型（图
+2A）；BMSCs经体外DAPI染色,在荧光显微镜下观
+察可见细胞核发蓝光（图2B)；左侧脑室移植
+BMSCs7d后,干细胞组脑组织中可见蓝色荧光的
+BMSCs,主要分布在损伤侧大脑皮质（图 2C）。
+
+
+FITC-H+
+100
+PE.43
+PE-H
+PE.24
+100.0
+95.4
+80
+106
+108
+
+104
+10°
+105
+0
+10
+10°
+10°
+CD29+
+CD45-
+CD90+
+CD106-
+
+
+注:横坐标为相对荧光强度,纵坐标为细胞计数
+图1BMSCs 流式细胞表面标志物鉴定结果
+
+
+20 um
+20 un
+B
+10um
+A
+C
+
+
+为小鼠BMSCs形态（×200）；B为DAPI标记的BMSCs（DAPI染色,x200）；C为干细胞组左侧皮质BMSCs的分布
+图2小鼠骨髓间充质干细胞的形态和分布
+
+
+·588
+
+
+三、4 组小鼠左侧皮质区神经元超微结构
+移植7d后,透射电镜结果显示,假手术组神经
+元和神经纤维形态正常,缺氧缺血组和安慰剂组神
+经元固缩变性,神经纤维肿胀,而经干细胞治疗后神
+经元形态改善,神经纤维肿胀减轻,详见图3。
+四、4 组小鼠左侧脑皮质神经元生长情况
+移植7d后,皮质区神经元表达存在组间差异
+F（3,8)=88.080,P<0.05］。进一步两两比较发现,
+干细胞组与缺氧缺血组和安慰剂组比较,神经元数
+量显著上升,差异均有统计学意义（P<0.05）；干细胞
+组与假手术组比较,干细胞组神经元显著减少,差异
+有统计学意义（P<0.05）,详见图4和图5。
+五、4 组小鼠左侧脑皮质小胶质细胞表达情况
+移植7d后,左侧皮质区小胶质细胞表达存在组
+间差异［F（3,8）=11.331,P=0.003］。进一步两两
+比较发现,干细胞组与缺氧缺血组和安慰剂组比较
+小胶质细胞数量显著下降,差异均有统计学意义（P<
+0.05）；干细胞组与假手术组比较,差异无统计学意
+义（P=0.079）,详见图6 和图 7。
+
+
+讨
+论
+
+
+本研究结果显示,经干细胞治疗的小鼠其小胶
+质细胞表达显著低于缺氧缺血组，而神经元表达则
+显著高于缺氧缺血组，该结果表明,BMSCs治疗
+HIBD可能通过抑制小胶质细胞的生长来促进神经
+元的形成,并减轻炎症反应，即BMSCs可能通过调
+节小胶质细胞发挥关键的神经保护机制。
+HIBD的发生发展随着时间的推移而进展,主
+要分为三个阶段:初级阶段,炎症反应不明显,在损
+伤后6～15h进入第二阶段[17];第二阶段炎症反应
+急性上调,出现脑水肿、细胞死亡以及血脑屏障破
+裂[18] ,该阶段持续 6 h,最长 3 d,是治疗 HIBD 的一
+个关键阶段1；第三阶段的损伤会持续几周，表现
+
+
+中华物理医学与康复杂志2023年7月第45卷第7期ChinJPhys MedRehabil，July2023，Vol.45，No.7
+
+
+为持续的炎症反应和异常神经胶质细胞增多,髓鞘
+再生受到抑制以及神经元变性等[20」。而其中小胶
+质细胞在围产期脑损伤的病理生理过程中起着重
+要的作用,在损伤的大脑中，小胶质细胞的激活是
+导致炎症反应的主要原因[²1’。其具有双重功能，
+可分为促炎 M1 表型和抗炎再生 M2 表型[22}。在
+围产期脑损伤中,小胶质细胞最初会对缺氧缺血等
+刺激产生反应,产生促炎细胞因子,从而加重脑损
+伤。在促炎阶段后,小胶质细胞改变其表型,其表
+达受体可下调炎症反应并启动组织修复因子[23」。
+干细胞单个核细胞包含多种细胞亚群,包括内
+皮祖细胞、间充质基质细胞、T调节细胞和抑制性
+单核细胞,这些细胞在不同样本中比例不同。目前
+还不清楚每种不同的干细胞来源的细胞如何有助
+于整体的神经保护。其中骨髓间充质干细胞是存
+在于成人骨髓中的多能干细胞，在适当的条件下可
+以分化成不同类型的细胞,能够耐受长期低温保
+存,保留高生存能力［24」。此外,BMSCs具有较低的
+免疫原性和较低的移植排斥或发展为移植物抗宿
+主病的风险。因此BMSCs 成为众多神经疾病治疗
+的研究热点。目前已有研究表明，干细胞治疗
+HIBD是有效的,但其具体机制众说不一,例如有研
+究显示，,干细胞的外泌体效应可通过干扰TLR4/
+CD14信号级联从而抑制炎症相关基因的转移,减
+少神经炎症反应[25」。如干细胞可以迁移到损伤的
+大脑半球来促进损伤的恢复26」。具体机制还有待
+进一步研究。
+鉴于神经炎症,特别是小胶质细胞与炎症之间的
+强烈联系,本实验从神经元和小胶质细胞人手,探讨了
+BMSCs 对新生鼠缺氧缺血的影响。本实验通过体外
+培养 BMSCs,发现该细胞呈梭形,贴壁生长,通过脑立
+体定位仪注射到左侧侧脑室能够缓慢的转移至损伤部
+位发挥作用［27。首先通过透射电镜技术观察脑组织
+
+
+SaAePLS
+
+
+缺氧缺血组
+
+
+假手术组
+
+
+缺氧缺血组
+安慰剂组
+
+
+干细胞组
+
+
+图34组小鼠左侧皮质神经元超微结构（×8000）
+
+
+中华物理医学与康复杂志2023年7月第45卷第7期ChinJPhys MedRehabil，July2023，Vol.45，No.
+
+
+589
+
+
+NeuN
+Dapi
+Merge
+假手术组
+s0uj
+Y
+缺氧缺血组
+D
+安慰剂组
+50u
+干细胞组
+50um
+
+
+注:A、B分别为假手术组左侧皮质 NeuN、Dapi 的免疫荧光染色图,C 为 A、B 两图的融合免疫荧光图;D、E 分别为缺氧缺血组左侧皮质
+NeuN、Dapi 的免疫荧光染色图,F 为 D、E 两图的融合免疫荧光图;G、H 分别为安慰剂组左侧皮质 NeuN、Dapi 的免疫荧光染色图,I为 G、H 两图
+的融合免疫荧光图;J、K 分别为假干细胞组左侧皮质 NeuN、Dapi 的免疫荧光染色图,L为JK两图的融合免疫荧光图
+图44组小鼠左侧皮质NeuN阳性细胞的表达情况（免疫荧光染色，x400）
+
+
+左侧皮质区
+0.10-
+q
+
+0.08-
+0.06-
+0.04-
+0.02-
+0.00
+假手
+
+
+注：与干细胞组比较，°P<0.05
+
+
+图54组小鼠左侧皮质NeuN阳性细胞平均光密度值比车
+
+
+超微结构,从组织学超微结构上发现脑发生缺氧缺
+血损伤后神经元固缩变性,神经纤维肿胀,而经过干
+细胞治疗后神经纤维肿胀减轻。接着通过免疫荧光
+技术检测四组小鼠脑组织中神经元及小胶质细胞的
+表达。
+综上所述,本研究发现骨髓间充质干细胞治疗新
+生鼠缺氧缺血性脑损伤可能通过抑制小胶质细胞激
+活,促进神经元再生,减轻炎症反应。目前,我们对
+BMSCs 在围产期脑损伤中的作用知之甚少,BMSCs 积
+极的神经保护作用背后的确切机制仍不清楚,这需要
+更深人地对其进行研究,以期BMSCs更有效地应用于
+脑损伤临床
+
